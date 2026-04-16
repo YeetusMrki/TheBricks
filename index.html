@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bricks</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <h1>The Bricks</h1>
+      </div>
+      <div class="status-panel">
+        <p id="scoreLabel">Rezultat: 0</p>
+        <p id="livesLabel">Življenja: 3</p>
+      </div>
+    </header>
+
+    <section class="content-grid">
+      <article class="instructions">
+        <h2>Navodila</h2>
+        <p>Premikajte ploščico levo in desno s tipkama <strong>←</strong> in <strong>→</strong>.</p>
+        <p>Za začetek igre pritisnite <strong>Preslednico</strong> ali kliknite na gumb <strong>Start</strong>.</p>
+        <p>Unovčite žoge tako, da zadenejo vse opeke.</p>
+        <p>Če ga izgubiš, izgubiš življenje. Igra se konča, ko zmanjka življenj.</p>
+        <button id="startBtn" class="cta">Start</button>
+      </article>
+
+      <article class="game-panel">
+        <div class="canvas-frame">
+          <canvas id="gameCanvas" width="640" height="360"></canvas>
+        </div>
+      </article>
+    </section>
+  </main>
+  <div id="winPopup" class="overlay hidden">
+    <div class="popup">
+      <p class="popup-title">You win!</p>
+      <p class="popup-message">Bravo! Uspešno si uničil vse opeke.</p>
+      <button id="playAgainBtn" class="cta">Igra znova</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
